@@ -1,14 +1,15 @@
+
 :root {
+    /* Colors */
     --primary-color: #593B48;
     --secondary-color: #F4B6C2;
     --accent-color: #D98FA3;
     --text-dark: #593B48;
     --text-light: #806873;
     --white: #ffffff;
-    --light-gray: #F8F9FA;
-}
-{
-    /* Spacing - rem units scale with user's font size preferences */
+    --light-gray: #FFF5F7;
+
+    /* Spacing */
     --spacing-xs: 0.5rem;
     --spacing-sm: 1rem;
     --spacing-md: 2rem;
@@ -32,6 +33,7 @@
     --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
     --shadow-lg: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
+
 
 
 /*
