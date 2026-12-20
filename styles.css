@@ -7,7 +7,7 @@
     --white: #ffffff;
     --light-gray: #F8F9FA;
 }
-
+{
     /* Spacing - rem units scale with user's font size preferences */
     --spacing-xs: 0.5rem;
     --spacing-sm: 1rem;
