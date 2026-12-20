@@ -1,60 +1,12 @@
-/*
-================================================================================
-styles.css — The Stylesheet
-================================================================================
-
-This file controls how your HTML looks. Both index.html and about.html link
-to this same file, which is why they share the same styling.
-
-The file is organized into sections. Use the table of contents below to find
-specific areas, or just scroll through to explore.
-
-Table of Contents:
-1. CSS Variables
-2. Reset & Base Styles
-3. Typography
-4. Layout & Container
-5. Header & Navigation
-6. Hero Section
-7. Sections & Cards
-8. Buttons
-9. About Page
-10. Footer
-11. Images
-12. Utilities
-13. Responsive Styles (Media Queries)
-
-================================================================================
-*/
-
-
-/*
-================================================================================
-1. CSS VARIABLES
-================================================================================
-
-Variables let you define values once and reuse them throughout. They're defined
-with -- prefix and used with var(). Changing a variable here changes it
-everywhere it's used.
-
-→ Exercise 13: Try changing these colors and watch what happens
-*/
-
 :root {
-    /* Colors */
-    --primary-color: #2c3e50;
-    --secondary-color: #34495e;
-    --accent-color: #2672ad;
-    --text-dark: #2c3e50;
-    --text-light: #5f6f73;
-    /*
-    The accent and light-text colors are chosen so that text stays readable:
-    white on the accent color, and light text on the light background, both
-    pass the 4.5 to 1 contrast ratio that accessibility guidelines ask for.
-    If you change them, a contrast checker will tell you whether they still pass.
-    */
+    --primary-color: #593B48;
+    --secondary-color: #F4B6C2;
+    --accent-color: #D98FA3;
+    --text-dark: #593B48;
+    --text-light: #806873;
     --white: #ffffff;
-    --light-gray: #f8f9fa;
+    --light-gray: #F8F9FA;
+}
 
     /* Spacing - rem units scale with user's font size preferences */
     --spacing-xs: 0.5rem;
