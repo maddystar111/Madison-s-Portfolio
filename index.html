@@ -12,20 +12,7 @@
     <header>
         <div class="container header-content">
             <a href="index.html" class="logo">Madison's Portfolio</a>
-            <!--
-            The logo is just a styled link that points back to the homepage.
-            Update the text to match your site name.
-            -->
-
             <nav class="main-nav" aria-label="Main">
-                <!--
-                The <nav> element indicates this is navigation. Screen readers
-                recognize it and can announce "navigation" to users. The
-                aria-label gives it a name, so a screen reader says "Main
-                navigation". That matters once a page has more than one <nav>.
-                
-                → Exercise 12: Update these links to point to your sections
-                -->
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="page2.html">About Me</a></li>
@@ -34,74 +21,32 @@
             </nav>
         </div>
     </header>
-
     <main id="main">
-        <!--
-        The <main> element contains the primary content of the page.
-        There should be only one <main> per page. The id="main" is where
-        the skip link at the top of the page jumps to.
-        -->
-
         <section class="hero">
-            <!--
-            The "hero" is the large prominent section at the top of many sites.
-            It typically contains a headline and brief introducti
-            -->
             <div class="container">
                 <h1>Hello, Welcome To My Portfolio!</h1>
-
                 <p class="hero-text">
                    Hello! I'm Madison, a student learning <i>Computer Science</i>. This website is where I display my skills!
                 </p>
-                <!--
-                → Exercise 5: Rewrite this in your own voice
-                → Exercise 6: Try adding <strong> or <em> tags around key words
-                -->
-
                 <a href="about.html" class="btn btn-primary">Learn More About Me</a>
-                <!--
-                This looks like a button but is actually a link. The difference:
-                <button> is for actions (like submitting a form).
-                <a> is for navigation (going somewhere).
-                This navigates to the about page, so it's a link styled as a button.
-                -->
             </div>
         </section>
-
         <section class="section about-preview">
-            <!--
-            A preview of the about page content. Notice the class "section"—
-            this provides consistent padding across all sections.
-            
-            → Exercise 7: Rewrite the content in this section
-            → Exercise 9: Try adding an image here
-            -->
             <div class="container">
                 <h2>A Little Bit More About Me</h2>
-
                 <div class="card">
-                    <!--
-                    The "card" class creates a contained box with background,
-                    padding, and shadow. You'll see this pattern throughout.
-                    
-                    → Exercise 15, 16: Explore how padding and border-radius work
-                    → Exercise 22: Add hover effects to cards
-                    -->
                     <p>
                         Hello! My name is Madison. 
                         I am studying Computer Science and am aiming to make my own website.
                     </p>
-                
                     <figure class="profile-image">
                         <img src="https://cdn.britannica.com/20/194520-050-DCAE62F1/New-World-Sylvilagus-cottontail-rabbits.jpg"
                      alt="A rabbit sitting outside."
                     </figure>
-
                     <a href="about.html" class="btn">Read More</a>
                 </div>
             </div>
         </section>
-
         <section id="skills" class="section skills-section">
             <div class="container">
                 <h2>What I'm Learning</h2>
@@ -112,7 +57,6 @@
                 </div>
             </div>
         </section>
-        
         <section id="contact" class="section contact-section">
             <div class="container">
                 <h2>Get In Touch</h2>
