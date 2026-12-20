@@ -34,17 +34,6 @@
     --shadow-lg: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
 
-
-
-/*
-================================================================================
-2. RESET & BASE STYLES
-================================================================================
-
-Browsers have default styles that vary. These rules create a consistent
-starting point.
-*/
-
 * {
     margin: 0;
     padding: 0;
@@ -551,18 +540,44 @@ These rules take effect when the screen is 768px or narrower.
         padding: 1rem;
     }
 }
-*/
 
+/* Contact form layout improvements */
 
-/*
-================================================================================
-END OF STYLESHEET
-================================================================================
+.contact-section .card {
+    max-width: 650px;
+    margin: 0 auto;
+    text-align: left;
+    color: var(--text-dark);
+}
 
-As you work through the exercises, you'll encounter most of these rules.
-The comments point to relevant exercises, but feel free to experiment with
-anything that catches your interest.
+.contact-section .form-group {
+    margin-bottom: var(--spacing-md);
+}
 
-If something breaks, that's useful information—you've learned what that
-rule does. You can always undo changes or start fresh.
-*/
+.contact-section .form-group label {
+    display: block;
+    margin-bottom: var(--spacing-xs);
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+.contact-section .form-group input,
+.contact-section .form-group select,
+.contact-section .form-group textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-main);
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.contact-section .form-group textarea {
+    resize: vertical;
+}
+
+.contact-section button {
+    margin-top: var(--spacing-xs);
+}
