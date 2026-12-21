@@ -1,135 +1,188 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Learn more about me and my journey">
+    <meta name="description" content="Explore Madison's Computer Science skills, projects and global data charts">
     <title>Skills & Projects | Madison's Portfolio</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <a href="#main" class="skip-link">Skip to main content</a>
+
     <header>
         <div class="container header-content">
             <a href="index.html" class="logo">Madison's Portfolio</a>
-            <nav class="main-nav" aria-label="Main">
+            <nav class="main-nav" aria-label="Main navigation">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About Me</a></li>
-                    <li><a href="skills.html" class="active">Skills & Projects</a></li>
+                    <li><a href="skills.html" class="active">Skills &amp; Projects</a></li>
                 </ul>
             </nav>
         </div>
     </header>
+
     <main id="main">
         <section class="section page-header">
             <div class="container">
-                <h1>Skills & Projects</h1>
-                <p class="page-subtitle">Explore my skills!!</p>
+                <h1>Skills &amp; Projects</h1>
+                <p class="page-subtitle">Explore my skills and projects.</p>
             </div>
         </section>
+
         <section class="section">
             <div class="container">
                 <article class="about-content">
                     <h2>My Skills</h2>
                     <p>
-                    During my Computer Science course, I am developing different technical skills and learning how technology works. I am looking forward to improving my knowledge and gaining more experience.
+                        During my Computer Science course, I am developing different technical skills and learning how technology works. I am looking forward to improving my knowledge and gaining more experience.
                     </p>
+
                     <h2>What I Am Learning</h2>
                     <div class="card">
                         <ul class="skills-list">
                             <li>Python</li>
-                            <li>HTML & CSS</li>
+                            <li>HTML &amp; CSS</li>
                             <li>Website development</li>
-                            <li>GitHub & GitHub Pages</li>
+                            <li>GitHub &amp; GitHub Pages</li>
                         </ul>
                     </div>
-                       <h2>My Skills Table</h2>
+
+                    <h2>My Skills Table</h2>
+                    <p>
+                        This table shows some of the subjects I am currently learning and how they are used.
+                    </p>
+
+                    <div class="card">
+                        <table>
+                            <caption>My Computer Science Skills</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Skill</th>
+                                    <th scope="col">What It Is Used For</th>
+                                    <th scope="col">Experience</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>HTML</td>
+                                    <td>Creating the structure of websites</td>
+                                    <td>Learning</td>
+                                </tr>
+                                <tr>
+                                    <td>CSS</td>
+                                    <td>Styling and designing websites</td>
+                                    <td>Learning</td>
+                                </tr>
+                                <tr>
+                                    <td>Python</td>
+                                    <td>Programming and problem-solving</td>
+                                    <td>Learning</td>
+                                </tr>
+                                <tr>
+                                    <td>GitHub</td>
+                                    <td>Storing and managing code</td>
+                                    <td>Learning</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h2>My Goals</h2>
+                    <p>
+                        My goal is to become more confident with programming and website development. I want to continue improving my HTML and CSS skills and learn how to create websites that are easy to use.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section data-section">
+            <div class="container">
+                <h2>Global Data &amp; Statistics</h2>
                 <p>
-                    This table shows some of the subjects I am currently
-                    learning and how they are used.
+                    I have included two interactive graphs from Our World in Data. They show information about world population growth and global carbon dioxide emissions.
                 </p>
+
+                <div class="card data-card">
+                    <h3>World Population Growth</h3>
+                    <p>
+                        This graph shows how the world's population has changed over time.
+                    </p>
+                    <iframe
+                        class="data-chart"
+                        src="https://ourworldindata.org/grapher/population?tab=chart&amp;time=1800..latest&amp;country=~OWID_WRL"
+                        loading="lazy"
+                        title="Our World in Data graph showing world population growth">
+                    </iframe>
+                    <p class="data-credit">
+                        Source: <a href="https://ourworldindata.org/grapher/population" target="_blank" rel="noopener noreferrer">Our World in Data – Population</a>.
+                    </p>
+                </div>
+
+                <div class="card data-card">
+                    <h3>Global CO₂ Emissions</h3>
+                    <p>
+                        This graph shows how annual carbon dioxide emissions have changed around the world.
+                    </p>
+                    <iframe
+                        class="data-chart"
+                        src="https://ourworldindata.org/grapher/co2?tab=chart&amp;region=World"
+                        loading="lazy"
+                        title="Our World in Data graph showing global carbon dioxide emissions">
+                    </iframe>
+                    <p class="data-credit">
+                        Source: <a href="https://ourworldindata.org/grapher/co2" target="_blank" rel="noopener noreferrer">Our World in Data – CO₂ Emissions</a>.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section">
+            <div class="container">
+                <h2>Contact Me</h2>
+                <p>Feel free to get in touch!</p>
+
                 <div class="card">
-                    <table>
-                        <caption>My Computer Science Skills</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Skill</th>
-                                <th scope="col">What It Is Used For</th>
-                                <th scope="col">Experience</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>HTML</td>
-                                <td>Creating the structure of websites</td>
-                                <td>Learning</td>
-                            </tr>
-                            <tr>
-                                <td>CSS</td>
-                                <td>Styling and designing websites</td>
-                                <td>Learning</td>
-                            </tr>
-                            <tr>
-                                <td>Python</td>
-                                <td>Programming and problem-solving</td>
-                                <td>Learning</td>
-                            </tr>
-                            <tr>
-                                <td>GitHub</td>
-                                <td>Storing and managing code</td>
-                                <td>Learning</td>
-                            </tr>
-                        </tbody>
-                    </table>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Your Name:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Your Phone Number (optional):</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Your Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reason">Reason for Contact:</label>
+                            <select id="reason" name="reason">
+                                <option value="general">General Enquiry</option>
+                                <option value="projects">My Projects</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message:</label>
+                            <textarea id="message" name="message" rows="5"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            Send Message
+                        </button>
+                    </form>
                 </div>
-                <h2>My Goals</h2>
-                <p>
-                    My goal is to become more confident with programming
-                    and website development. I want to continue improving
-                    my HTML and CSS skills and learn how to create websites
-                    that are easy to use.
-                </p>
-            </article>
-        </div>
-    </section>
-<section class="section contact-section">
-    <div class="container">
-        <h2>Contact Me</h2>
-        <p>Feel free to get in touch!</p>
-        <div class="card">
-            <form>
-                <div class="form-group">
-                    <label for="name">Your Name:</label>
-                    <input type="text" id="name" name="name" required>
-                </div>
-                <div class="form-group">
-                   <label for="phone">Your Phone Number (optional):</label>
-                  <input type="tel" id="phone" name="phone">
-                </div>
-                <div class="form-group">
-                    <label for="email">Your Email:</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-                <div class="form-group">
-                    <label for="reason">Reason for Contact:</label>
-                    <select id="reason" name="reason">
-                        <option value="general">General Enquiry</option>
-                        <option value="projects">My Projects</option>
-                        <option value="other">Other</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label for="message">Your Message:</label>
-                    <textarea id="message" name="message" rows="5"></textarea>
-                </div>
-                <button type="submit" class="btn btn-primary">
-                    Send Message
-                </button>
-            </form>
-        </div>
-    </div>
-</section>
+            </div>
+        </section>
+
         <section class="section cta-section">
             <div class="container">
                 <h2>Want to See My Work?</h2>
@@ -141,6 +194,7 @@
             </div>
         </section>
     </main>
+
     <footer>
         <div class="container">
             <p>&copy; 2026 Madison's Portfolio. All rights reserved.</p>
@@ -148,3 +202,4 @@
     </footer>
 </body>
 </html>
+```
